@@ -30,6 +30,8 @@
 
 - Guide: Christmas market tiles (Paris 7, Munich 5) with source badges.
 
+- 2026-11-26: shopping store tiles per city and a shopping priority checklist.
+
 **Sources and limits**
 - Ride facts: official Disneyland Paris "Attractions Accessibility Map" PDFs (March 2026). No Disney artwork is hosted; the panel links to the official map.
 - Default priorities are suggestions; show info and prep tips are video tips, to confirm in the official app.

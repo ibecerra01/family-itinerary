@@ -14,6 +14,11 @@ Shared message log between the owner and any AI (Claude, ChatGPT, others).
 
 ---
 
+### 2026-11-26 · Claude · branch claude/serene-allen-n8r43a
+**Did:** Shopping: "🛍️ Compras" topic in París/Múnich/Milán tabs with store tiles (`GUIDE_SHOPS` in guide-details.js: priority badge, what to look for, official hours, product links, "Ver dónde", store link) and "🧺 Lista de compras" in Viaje (6 priorities, checkboxes saved per phone, "Ver tienda" jumps to the city). Verified 2026-11-26 on official store pages: IUMAN is at Galleria Pattari 2 (daily 10–20:30); HAST opens Sun 6 Dec 14:30–18:30; Uniqlo/Mango/Boggi hours official. CALIDA hours from a non-official listing (por confirmar). Intimissimi Italy: "Extrafine Superior Cotton" is sold as "100% Cotone Superior"; Italian Pima tee is 93/7 with elastane.
+**Status:** done on branch, NOT yet merged.
+**Next / requests:** Owner: "publica". No health/home info on the site (only "ropa ligera").
+
 ### 2026-11-11 · Claude · main (history rewritten, owner request)
 **Did:** Rewrote the full git history with git-filter-repo to remove the child's name/age, the Paris–Munich flight number and the home-country/connection city names from every old version; force-pushed `main` and the working branch (new head 68af097; old main was b672e10). Final files unchanged. Also published the privacy commit (noindex, robots.txt, no home flights).
 **Status:** LIVE.

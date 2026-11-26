@@ -133,12 +133,12 @@ equipaje: ["Equipaje", [
 
 // Shopping priorities (owner's list). [priority, what, where, shop id in GUIDE_SHOPS]
 const SHOPLIST = [
- ["1","Intimissimi (IUMAN) · camiseta Extrafine Superior Cotton","Milán","iuman"],
+ ["1","Intimissimi (IUMAN) · camiseta Extrafine Superior Cotton (en Italia: «100% Cotone Superior»)","Milán","iuman"],
  ["2","CALIDA · Balanced Day (MicroModal)","Múnich","calida"],
  ["3","Intimissimi (IUMAN) · camiseta Soft Silk","Milán","iuman"],
  ["4","Uniqlo · camiseta 100% Supima Cotton","París o Milán","uniqlo-opera"],
  ["5","Mango Man · camisa de lyocell tejido","París o Milán","mango-rivoli"],
- ["6","HAST / Boggi · camisa de vestir de algodón fino","París o Milán","hast"]
+ ["6","HAST (París) o Casa Boggi (Milán) · camisa de vestir de algodón fino","París o Milán","hast"]
 ];
 const CHECKS = [
  ["Disneyland: entradas 1 día / 2 parques, sáb 5 dic","https://www.disneylandparis.com/",true],
