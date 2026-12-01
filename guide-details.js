@@ -117,6 +117,7 @@ window.GUIDE_FOOD = [
 "why": "El plan familiar lo propone como comida tardía o cena temprana al bajar de Montmartre hacia Pigalle. Es muy pequeño: conviene reservar o ir temprano.",
 "hours": "Mediodía y noche, abre domingo (según TheFork; por confirmar)."
 },
+{"id": "kuna", "city": "paris", "emoji": "🧀", "name": "Kuna Naan · Pigalle", "when": "Dom 6 · Pigalle (junto al Moulin Rouge)", "address": "39 Rue Jean-Baptiste Pigalle, 75009 Paris", "url": "https://kuna-family.com/pages/kuna-naan-pigalle", "image": "", "desc": "Street food india: naans caseros rellenos y cubiertos de raclette fundida (pollo o carne deshilachada); ~€11–12 por naan.", "why": "Elegido por la familia (video en redes: «meilleur qu'avant»). Queda al bajar de Montmartre hacia Pigalle el domingo 6. Ojo con el horario: el domingo solo está confirmado el mediodía (11:30–14:30); si abre el domingo por la noche (desde ~18:30), sirve como cena temprana antes de Galeries Lafayette (cierra 20:00). El lunes abre mediodía y noche. Es una alternativa a Disco Burgers, en la misma zona.", "hours": "Lun–mar 11:30–14:30 y 18:30–22:00 · mié–vie 11:30–14:45 y 18:30–22:00 · sáb 11:30–14:45 y 18:00–22:00 · dom 11:30–14:30, noche por confirmar (listados no oficiales)."},
 {
 "id": "flanerie",
 "city": "paris",

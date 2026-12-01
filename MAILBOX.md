@@ -14,6 +14,11 @@ Shared message log between the owner and any AI (Claude, ChatGPT, others).
 
 ---
 
+### 2026-12-01 · Claude · branch claude/serene-allen-n8r43a
+**Did:** Added Kuna Naan (39 Rue Jean-Baptiste Pigalle, raclette naans ~€11–12) to Paris "Comer y beber", owner request. Hours from directory listings (official page has none); Sunday evening unconfirmed, flagged in the tile.
+**Status:** done on branch, NOT yet merged (together with the shopping tiles).
+**Next / requests:** Owner: "publica".
+
 ### 2026-11-26 · Claude · branch claude/serene-allen-n8r43a
 **Did:** Shopping: "🛍️ Compras" topic in París/Múnich/Milán tabs with store tiles (`GUIDE_SHOPS` in guide-details.js: priority badge, what to look for, official hours, product links, "Ver dónde", store link) and "🧺 Lista de compras" in Viaje (6 priorities, checkboxes saved per phone, "Ver tienda" jumps to the city). Verified 2026-11-26 on official store pages: IUMAN is at Galleria Pattari 2 (daily 10–20:30); HAST opens Sun 6 Dec 14:30–18:30; Uniqlo/Mango/Boggi hours official. CALIDA hours from a non-official listing (por confirmar). Intimissimi Italy: "Extrafine Superior Cotton" is sold as "100% Cotone Superior"; Italian Pima tee is 93/7 with elastane.
 **Status:** done on branch, NOT yet merged.
