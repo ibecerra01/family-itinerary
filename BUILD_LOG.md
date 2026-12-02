@@ -34,6 +34,8 @@
 
 - 2026-12-02: Louvre visit (Mon 7), EU-rate prices, Cómo reservar section, general tax-free instructions.
 
+- 2026-12-02: Milan guide tiles (sights, kids, Christmas events, day trips) and Milan bookings.
+
 **Sources and limits**
 - Ride facts: official Disneyland Paris "Attractions Accessibility Map" PDFs (March 2026). No Disney artwork is hosted; the panel links to the official map.
 - Default priorities are suggestions; show info and prep tips are video tips, to confirm in the official app.

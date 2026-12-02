@@ -32,7 +32,11 @@ viaje: ["Viaje", [
   ["Cena bávara (Múnich, una noche): Augustiner-Keller, reservar online o por teléfono","s","https://www.augustinerkeller.de/en"],
   ["Restaurante con mesa en Disney (opcional): en la app o el sitio, hasta 2 meses antes","o","https://www.disneylandparis.com/en-usd/dining/advance-table-booking"],
   ["Check-in easyJet (sáb 19): abierto desde el 19 nov hasta 2 h antes; la entrega de maletas cierra 14:30","o","https://www.easyjet.com/"],
-  ["Tarjetas Navigo Easy (3): se compran al llegar a CDG el vie 4, en máquinas grandes o taquilla","o","https://www.iledefrance-mobilites.fr/titres-et-tarifs/supports/passe-navigo-easy"]]],
+  ["La Última Cena (Milán): agotada 12–19 dic; nuevas entradas el mié 9 dic a las 12:00 (hora de Italia) para 15–20 dic","o","https://cenacolovinciano.vivaticket.it/"],
+  ["Duomo de Milán + terrazas: entrada con hora; niña con tarifa reducida","o","https://www.duomomilano.it/"],
+  ["Concierto de Navidad en el Duomo (jue 17 dic): gratis con reserva; abre cerca de la fecha","o","https://www.duomomilano.it/concerti-2026-schola-cantorum-venerandae-fabricae/"],
+  ["Casa de Papá Noel (Villaggio delle Meraviglie): visita gratuita con reserva","o","https://villaggiodellemeraviglie.com/"],
+ ["Tarjetas Navigo Easy (3): se compran al llegar a CDG el vie 4, en máquinas grandes o taquilla","o","https://www.iledefrance-mobilites.fr/titres-et-tarifs/supports/passe-navigo-easy"]]],
  ["Lista de compras", "SHOPLIST"]
 ]],
 paris: ["París", [
@@ -111,6 +115,10 @@ milan: ["Milán", [
  ["Llegada (sáb 12)", [
   ["Llegada a Milano Centrale a las 17:15","o"],
   ["De Milano Centrale a Cadorna: metro M2 (verde), directo, sin cambios","o","https://www.atm.it/"]]],
+ ["Avisos", [
+  ["Lunes 14: cerrados el Cenacolo, los museos del Castello, Brera, el Museo de la Ciencia, Historia Natural y el Acuario. Abiertos: Duomo, Museo de La Scala, Galleria, Palazzo Marino y los mercados","o"],
+  ["La Última Cena está agotada del 12 al 19 dic; probar el mié 9 dic a las 12:00 (hora de Italia), cuando liberan entradas para 15–20 dic","o","https://cenacolovinciano.vivaticket.it/"],
+  ["Museos cívicos (Castello, Historia Natural, Acuario) y Brera: menores de 18 gratis","o"]]],
  ["Imprescindibles", "SPOTS"],
  ["Para la niña", "SPOTS"],
  ["Navidad y eventos", "SPOTS"],

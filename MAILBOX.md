@@ -15,6 +15,11 @@ Shared message log between the owner and any AI (Claude, ChatGPT, others).
 ---
 
 ### 2026-12-02 · Claude · branch claude/serene-allen-n8r43a
+**Did:** Milan guide: sections Avisos, Imprescindibles (7), Para la niña (5), Navidad y eventos (7), Excursiones (4) as tiles (`GUIDE_SPOTS` in guide-details.js; renderer `spotsHtml` in guide.js, section value "SPOTS"). Verified on official pages 2026-12-02. Key facts: Last Supper sold out 12–19 Dec, extra tickets Wed 9 Dec 12:00 Italy time for 15–20 Dec; most museums closed Mon 14 Dec; Turin Mole/Cinema museum closed 9–16 Dec; Duomo Christmas concert Thu 17 Dec (free, booking opens near the date); Sun 13 Nutcracker is a dance-school production. MiCo "A Christmas Magic" not running in 2026 and Darsena village has no dates: both left out. Christmas Wonderland Milano included as unverified. Added 4 Milan items to "Cómo reservar". Also on branch: shopping list grouped by city.
+**Status:** done on branch, NOT yet merged.
+**Next / requests:** Owner: "publica". Milan map tab still has no day plan (only tiles in the guide).
+
+### 2026-12-02 · Claude · branch claude/serene-allen-n8r43a
 **Did:** Lista de compras grouped by city (París, Múnich, Milán). Items that can be bought in either Paris or Milan appear in both and share one checkbox (key = priority number). Store name shown on each line.
 **Status:** done on branch, NOT yet merged.
 **Next / requests:** Owner: "publica".
