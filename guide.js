@@ -111,9 +111,10 @@ milan: ["Milán", [
  ["Llegada (sáb 12)", [
   ["Llegada a Milano Centrale a las 17:15","o"],
   ["De Milano Centrale a Cadorna: metro M2 (verde), directo, sin cambios","o","https://www.atm.it/"]]],
- ["Plan", [
-  ["Itinerario pendiente: Duomo, Castello Sforzesco (junto a Cadorna), Brera y mercados navideños","s"],
-  ["Excursiones posibles: lago de Como, Bérgamo, Turín o los Alpes; elegir 1–2 días","s"]]],
+ ["Imprescindibles", "SPOTS"],
+ ["Para la niña", "SPOTS"],
+ ["Navidad y eventos", "SPOTS"],
+ ["Excursiones", "SPOTS"],
  ["Compras", [
   ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
   ["En diciembre puede haber poca ropa de verano (camisas muy ligeras); ropa interior y camisetas básicas suelen estar todo el año","s"],
@@ -195,7 +196,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!shell.hidden)goBac
 shell.querySelectorAll("[data-gtab]").forEach(b=>b.onclick=()=>{state.tab=b.dataset.gtab;if(state.sec>=0&&history.state&&history.state.fi==="guide-sec"){history.back();return;}state.sec=-1;save();draw();body.scrollTop=0;});
 if(history.state&&history.state.fi)history.replaceState(null,"");
 
-const ICONS={"Días de traslado (horarios locales)":"✈️","Alojamiento":"🏨","Reservas y pendientes":"✅","Moverse":"🚇","Mercados y luces de Navidad":"🎄","Mercados":"🎄","Comer y beber":"☕","Avisos":"⚠️","Horarios clave":"🕘","Decisiones pendientes":"🤔","Llegada (sáb 12)":"🚆","Plan":"🗺️","Salida (sáb 19)":"🧳","Ropa":"🧥","Salud y bolso del día":"💊","Electricidad y documentos":"🔌","Apps para instalar":"📱","Compras":"🛍️","Lista de compras":"🧺","Cómo reservar":"🎟️"};
+const ICONS={"Días de traslado (horarios locales)":"✈️","Alojamiento":"🏨","Reservas y pendientes":"✅","Moverse":"🚇","Mercados y luces de Navidad":"🎄","Mercados":"🎄","Comer y beber":"☕","Avisos":"⚠️","Horarios clave":"🕘","Decisiones pendientes":"🤔","Llegada (sáb 12)":"🚆","Plan":"🗺️","Salida (sáb 19)":"🧳","Ropa":"🧥","Salud y bolso del día":"💊","Electricidad y documentos":"🔌","Apps para instalar":"📱","Compras":"🛍️","Lista de compras":"🧺","Cómo reservar":"🎟️","Imprescindibles":"⭐","Para la niña":"🧒","Navidad y eventos":"🎄","Excursiones":"🚆"};
 function tag(t){const x=TAGS[t]||TAGS.s;return '<span class="gd-tag" style="background:'+x[1]+'">'+x[0]+'</span>';}
 function detailFor(text){const D=window.GUIDE_DETAILS||{};for(const k in D){if(text.startsWith(k))return D[k];}return "";}
 function itemHtml(it){
@@ -234,11 +235,21 @@ function shopsHtml(cityKey){
   +'<details class="gd-why"><summary>Por qué</summary><p>'+esc(f.why)+'</p><p class="gd-src">'+esc(f.address)+'</p></details>'
   +'<div class="gd-acts"><a class="dz-btn" target="_blank" rel="noopener" href="'+mapsUrl(f)+'">📍 Ver dónde</a>'+(f.url?'<a class="dz-btn" target="_blank" rel="noopener" href="'+esc(f.url)+'">Tienda ↗</a>':'')+'</div></div></div>').join("")+'</div><div class="dz-land">Consejos</div>';
 }
+function spotList(cityKey,secTitle){return (window.GUIDE_SPOTS||[]).filter(f=>f.city===cityKey&&f.sec===secTitle);}
+function spotsHtml(cityKey,secTitle){
+ const list=spotList(cityKey,secTitle);if(!list.length)return '<div class="dz-note">Pendiente.</div>';
+ return '<div class="gd-food">'+list.map(f=>'<div class="gd-place">'
+  +'<div class="gd-ph noimg"><img loading="lazy" alt="'+esc(f.name)+'" data-wiki="'+esc(f.wiki||"")+'"><span>'+esc(f.emoji||"📍")+'</span>'+(f.badge?'<em class="gd-badge" style="background:'+(f.color||"#2a6f97")+'">'+esc(f.badge)+'</em>':'')+'</div>'
+  +'<div class="gd-pb"><b>'+esc(f.name)+'</b><small>'+esc(f.when||"")+'</small><p>'+esc(f.desc)+'</p>'
+  +'<p class="gd-src">'+(f.dates?'📅 '+esc(f.dates)+'<br>':'')+(f.hours?'🕘 '+esc(f.hours)+'<br>':'')+(f.price?'🎟️ '+esc(f.price):'')+'</p>'
+  +'<details class="gd-why"><summary>Por qué y consejos</summary><p>'+esc(f.why)+'</p>'+(f.address?'<p class="gd-src">'+esc(f.address)+'</p>':'')+'</details>'
+  +'<div class="gd-acts">'+(f.address?'<a class="dz-btn" target="_blank" rel="noopener" href="'+mapsUrl(f)+'">📍 Ver dónde</a>':'')+(f.booking_url?'<a class="dz-btn" target="_blank" rel="noopener" href="'+esc(f.booking_url)+'">Reservar ↗</a>':'')+(f.url?'<a class="dz-btn" target="_blank" rel="noopener" href="'+esc(f.url)+'">Oficial ↗</a>':'')+'</div></div></div>').join("")+'</div>';
+}
 function checksDone(){return CHECKS.filter((c,i)=>c[2]||state.done[i]).length;}
 function drawTiles(){
  let h='<div class="dz-note">Resumen del viaje: planes de la familia, reservas y consejos de videos. Etiquetas:<div class="gd-legend">'+Object.keys(TAGS).map(tag).join("")+'</div>Lo marcado <b>Confirmar</b> o <b>Video</b> no es dato oficial: verificar antes de depender de ello.</div><div class="gd-grid">';
  TABS[state.tab][1].forEach((sec,i)=>{
-  const sub=sec[1]==="CHECK"?checksDone()+' de '+CHECKS.length+' listos':sec[1]==="SHOPLIST"?SHOP_KEYS.filter(k=>state.shop[k]).length+' de '+SHOP_KEYS.length+' comprados':sec[1].length+(sec[1].length===1?' dato':' datos');
+  const sub=sec[1]==="CHECK"?checksDone()+' de '+CHECKS.length+' listos':sec[1]==="SHOPLIST"?SHOP_KEYS.filter(k=>state.shop[k]).length+' de '+SHOP_KEYS.length+' comprados':sec[1]==="SPOTS"?spotList(state.tab,sec[0]).length+' lugares':sec[1].length+(sec[1].length===1?' dato':' datos');
   h+='<button type="button" class="gd-tile" data-sec="'+i+'"><span class="gd-ico">'+(ICONS[sec[0]]||"📌")+'</span><span class="gd-tt">'+esc(sec[0])+'</span><span class="gd-sub">'+sub+'</span></button>';
  });
  body.innerHTML=h+'</div>';
@@ -249,6 +260,8 @@ function drawSection(sec){
  if(sec[1]==="CHECK"){
   h+='<div class="dz-note" style="margin:0 0 6px">'+checksDone()+' de '+CHECKS.length+' listos · se guarda solo en este teléfono</div>';
   CHECKS.forEach((c,i)=>{h+='<div class="dz-row dz-prep"><label><input type="checkbox" data-gcheck="'+i+'"'+(c[2]||state.done[i]?" checked":"")+(c[2]?" disabled":"")+'><span>'+esc(c[0])+(c[2]?' <b style="color:#2e7d4f">· Comprado</b>':'')+'</span></label>'+(c[1]?'<a target="_blank" rel="noopener" href="'+c[1]+'">Abrir ↗</a>':'')+'</div>';});
+ }else if(sec[1]==="SPOTS"){
+  h+=spotsHtml(state.tab,sec[0]);
  }else if(sec[1]==="SHOPLIST"){
   h+='<div class="dz-note" style="margin:0 0 6px">Por ciudad; el número es la prioridad. Lo que se puede comprar en París o en Milán aparece en ambas y se marca una sola vez. Toca «Ver tienda» para ir a la ficha. Se guarda solo en este teléfono.</div>';
   SHOP_CITIES.forEach(c=>{h+='<div class="dz-land">'+c[1]+'</div>';SHOPLIST.filter(x=>x[2]===c[0]).forEach(x=>{h+='<div class="dz-row dz-prep"><label><input type="checkbox" data-shop="'+x[0]+'"'+(state.shop[x[0]]?" checked":"")+'><span><b>'+x[0]+'.</b> '+esc(x[1])+' <small style="color:#6b7a8c">· '+esc(x[4])+'</small></span></label><a href="#" data-goshop="'+c[0]+'">Ver tienda</a></div>';});});
