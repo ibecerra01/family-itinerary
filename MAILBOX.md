@@ -15,6 +15,11 @@ Shared message log between the owner and any AI (Claude, ChatGPT, others).
 ---
 
 ### 2026-12-02 · Claude · branch claude/serene-allen-n8r43a
+**Did:** Prices updated: the family holds EU passports, and both the Louvre (€22) and Sainte-Chapelle (€16) give the EEA rate to EEA citizens OR residents (official pages). Tax-free tips now say refunds depend on residence outside the EU, so EU-passport holders need proof of non-EU residence. Nationality itself is not written on the site (only "tarifa UE/EEE").
+**Status:** done on branch, NOT yet merged (with the Louvre visit).
+**Next / requests:** Owner: "publica".
+
+### 2026-12-02 · Claude · branch claude/serene-allen-n8r43a
 **Did:** Owner wants to visit the Louvre inside. Mon 7: lunch shortened to 12:30–13:30; "Louvre exterior" replaced by "Museo del Louvre" 13:45–16:30 (official louvre.fr: Mon 9–18, closed Tue; non-EEA adult €32, under-18 free, timed slot recommended); Tuileries unchanged from 16:30. Added Louvre ticket to the bookings checklist.
 **Status:** done on branch, NOT yet merged.
 **Next / requests:** Owner: "publica" and book ticket.louvre.fr.

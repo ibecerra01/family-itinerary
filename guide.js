@@ -44,10 +44,10 @@ paris: ["París", [
   ["Ruta de luces gratis: Champs-Élysées, Avenue Montaigne (Dior, n.º 30), Concorde y Place Vendôme (a ~10 min a pie de Tullerías)","v"],
   ["Galeries Lafayette, domingo 11:00–20:00. Terraza gratis y abierta en invierno (con pista de hielo); cierra con lluvia o viento","o","https://haussmann.galerieslafayette.com/en/the-terrace-at-galeries-lafayette/"],
   ["Galeries Lafayette (dom 6): vitrinas afuera, árbol bajo la cúpula, baños y cafetería en el piso 6","v"],
-  ["Pedir reembolso de impuestos (tax free) en Galeries Lafayette con pasaporte si la compra supera el mínimo","v"],
+  ["Pedir reembolso de impuestos (tax free) en Galeries Lafayette si la compra supera el mínimo; con pasaporte de la UE hay que probar residencia fuera de la UE","v"],
   ["Torre Eiffel: destella 5 min al inicio de cada hora desde el anochecer; en invierno el último es a las 23:00","o","https://www.toureiffel.paris/fr/le-monument/illuminations"],
   ["Notre-Dame: entrada gratis; reserva opcional solo en el sitio o la app oficial, abre como máximo 2 días antes. No pagar a terceros","o","https://www.notredamedeparis.fr/visiter/reserver-gratuitement/"],
-  ["Sainte-Chapelle: menores de 18 gratis, adultos €22, 9:00–17:00 en invierno; reservar horario también para la niña","o","https://www.sainte-chapelle.fr/visiter/informations-pratiques"]]],
+  ["Sainte-Chapelle: €16 por adulto con tarifa UE/EEE (ciudadanos o residentes; €22 el resto), menores de 18 gratis, 9:00–17:00 en invierno; reservar horario también para la niña y llevar pasaporte o DNI de la UE","o","https://www.sainte-chapelle.fr/visiter/informations-pratiques"]]],
  ["Comer y beber", [
   ["En los mercados: raclette, tartiflette, crepe de Nutella y banana, gofres, castañas, vin chaud y chocolate caliente para la niña","v"],
   ["Platos de invierno en bistró: coq au vin, cassoulet, choucroute, tarte tatin, profiteroles","v"],
@@ -56,7 +56,7 @@ paris: ["París", [
  ["Compras", [
   ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
   ["En diciembre puede haber poca ropa de verano (camisas muy ligeras); ropa interior y camisetas básicas suelen estar todo el año","s"],
-  ["Tax free: residentes fuera de la UE pueden pedir el formulario de devolución de IVA con pasaporte si la compra supera el mínimo por tienda","s"]]],
+  ["Tax free: depende de vivir fuera de la UE, no de la nacionalidad. Con pasaporte de la UE hay que demostrar la residencia fuera de la UE (documento de residencia del país donde viven); sin eso no hay devolución de IVA","s"]]],
  ["Avisos", [
   ["En Francia el paracetamol y el ibuprofeno solo se venden en farmacia, detrás del mostrador: traerlos de casa","o","https://ansm.sante.fr/dossiers-thematiques/les-anti-inflammatoires-non-steroidiens-ains-ibuprofene-ketoprofene-acide-acetylsalicylique"],
   ["Baños públicos de pago (~€2) cerca de Notre-Dame; usar los de museos, tiendas grandes y cafés","v"]]]
@@ -81,7 +81,7 @@ munich: ["Múnich", [
  ["Compras", [
   ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
   ["En diciembre puede haber poca ropa de verano (camisas muy ligeras); ropa interior y camisetas básicas suelen estar todo el año","s"],
-  ["Tax free: residentes fuera de la UE pueden pedir el formulario de devolución de IVA con pasaporte si la compra supera el mínimo por tienda","s"]]],
+  ["Tax free: depende de vivir fuera de la UE, no de la nacionalidad. Con pasaporte de la UE hay que demostrar la residencia fuera de la UE (documento de residencia del país donde viven); sin eso no hay devolución de IVA","s"]]],
  ["Horarios clave", [
   ["Glockenspiel: 11:00 y 12:00","o","https://www.muenchen.de/sehenswuerdigkeiten/glockenspiel"],
   ["LEGO Store: lun–sáb 10:00–20:00, cerrado domingo","o","https://www.lego.com/de-de/stores/store/munchen-zentrum"],
@@ -105,7 +105,7 @@ milan: ["Milán", [
  ["Compras", [
   ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
   ["En diciembre puede haber poca ropa de verano (camisas muy ligeras); ropa interior y camisetas básicas suelen estar todo el año","s"],
-  ["Tax free: residentes fuera de la UE pueden pedir el formulario de devolución de IVA con pasaporte si la compra supera el mínimo por tienda","s"]]],
+  ["Tax free: depende de vivir fuera de la UE, no de la nacionalidad. Con pasaporte de la UE hay que demostrar la residencia fuera de la UE (documento de residencia del país donde viven); sin eso no hay devolución de IVA","s"]]],
  ["Salida (sáb 19)", [
   ["Malpensa Express desde Cadorna llega a T2: ~43 min, cada 30 min","o","https://www.malpensaexpress.it/en/lines-and-timetable/how-to-reach-malpensa/reaching-terminal-2/"],
   ["Entrega de maletas 12:30–14:30 en Malpensa T2: tomar el tren hacia las 12:30","o"],
@@ -143,8 +143,8 @@ const SHOPLIST = [
 const CHECKS = [
  ["Disneyland: entradas 1 día / 2 parques, sáb 5 dic","https://www.disneylandparis.com/",true],
  ["Torre Eiffel: cima por ascensor, dom 6 a las 10:30","https://www.toureiffel.paris/en"],
- ["Sainte-Chapelle: lun 7 a las 10:00 (2 adultos + 1 gratis)","https://www.sainte-chapelle.fr/en/"],
- ["Louvre: entradas con horario lun 7 ~13:45 (2 adultos €32 + niña gratis)","https://ticket.louvre.fr/en"],
+ ["Sainte-Chapelle: lun 7 a las 10:00 (2 adultos tarifa UE €16 + niña gratis)","https://www.sainte-chapelle.fr/en/"],
+ ["Louvre: entradas con horario lun 7 ~13:45 (2 adultos tarifa UE/EEE €22 + niña gratis)","https://ticket.louvre.fr/en"],
  ["Notre-Dame: reserva gratuita opcional (abre máx. 2 días antes)","https://www.notredamedeparis.fr/visiter/reserver-gratuitement/"],
  ["Disney: restaurante con mesa (opcional)",""],
  ["Comprar 3 tarjetas Navigo Easy al llegar a CDG",""],
