@@ -14,7 +14,7 @@ window.GUIDE_DETAILS = {
 "Sáb 19 · Milán Malpensa":"La entrega de maletas cierra a las 14:30, una hora antes del vuelo. El Malpensa Express sale de Cadorna, junto al apartamento. Se llega a CDG T2D: por eso conviene un hotel en Roissypole, conectado con el tren gratuito CDGVAL.",
 "Dom 20 · Vuelo de regreso":"United opera en la Terminal 1 (Paris Aéroport). Desde Roissypole se llega en CDGVAL en pocos minutos.",
 "París 4–8 · Le Ruisseau":"A pasos de la estación Saint-Mandé (línea 1) y cerca de Vincennes (RER A directo a Disney): buena base para todo el plan de París.",
-"CDG 19–20":"Roissypole está entre las terminales 1 y 2 y conecta con el CDGVAL, tren gratuito cada pocos minutos. Evita depender de taxis la mañana del vuelo.",
+"CDG 19–20":"Reservado: habitación con cama doble y sofá cama, desayuno incluido. Queda en Roissy-en-France, junto al aeropuerto. Confirmar con el hotel cómo llegar desde la terminal 2D (llegada) y hacia la terminal 1 (vuelo del domingo): traslado del hotel o bus local. Hay una tasa municipal que se paga en el hotel.",
 // ---------------- París · Moverse ----------------
 "Una tarjeta Navigo Easy":"Cada persona necesita su propia tarjeta: no se puede pasar una tarjeta dos veces para dos personas. Es anónima (sin foto) y se recarga en máquinas o taquillas. Fuente: IDFM y videos «How to Buy Metro Tickets in Paris» y «What Paris Locals Know About the Metro».",
 "Comprarlas en CDG":"Ambos videos coinciden: la app IDF Mobilités a menudo no se instala o no acepta números extranjeros. Las máquinas grandes venden tarjetas y billetes; las pequeñas con lector morado solo recargan. Las taquillas con personal también venden.",

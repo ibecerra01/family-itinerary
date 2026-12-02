@@ -13,13 +13,13 @@ viaje: ["Viaje", [
   ["Vie 4 · Llegada a París CDG a las 11:35","o"],
   ["Mar 8 · Salir del hotel 14:00–14:15 · CDG 18:20 → Múnich 19:45","o"],
   ["Sáb 12 · Tren Múnich Hbf 9:23 → Verona 15:01 (cambio de 61 min) → Milano Centrale 16:02 → 17:15 · primera clase, mesa para 3","o"],
-  ["Sáb 19 · Milán Malpensa T2 15:30 → París CDG T2D 17:05 · noche cerca de CDG","o"],
+  ["Sáb 19 · Milán Malpensa T2 15:30 → París CDG T2D 17:05 · noche en Roissy-en-France","o"],
   ["Dom 20 · Vuelo de regreso desde CDG Terminal 1 (United) a las 13:25","o","https://www.parisaeroport.fr/en/passengers/flights/airlines/airline?airline=UA"]]],
  ["Alojamiento", [
   ["París 4–8 · Le Ruisseau, 137 Avenue Gallieni, Saint-Mandé · desayuno incluido","o","https://www.leruisseau.fr/"],
   ["Múnich 8–12 · hotel a pocos minutos a pie de la estación central","o"],
   ["Milán 12–19 · apartamento en zona Cadorna, con cocina y lavandería compartida","o"],
-  ["CDG 19–20 · por reservar · zona Roissypole (tren CDGVAL gratis a las terminales)","s"]]],
+  ["CDG 19–20 · Holiday Inn Express Paris-CDG Airport, 5 Rue du Voyageur, Roissy-en-France · desayuno incluido","o","https://www.google.com/maps/search/?api=1&query=Holiday%20Inn%20Express%20Paris%20CDG%20Airport%2C%205%20Rue%20du%20Voyageur%2C%2095700%20Roissy-en-France"]]],
  ["Reservas y pendientes", "CHECK"],
  ["Lista de compras", "SHOPLIST"]
 ]],
@@ -152,7 +152,7 @@ const CHECKS = [
  ["Múnich: cena bávara reservada",""],
  ["Nymphenburg: entrada con horario (obligatoria si se visita)","https://www.schloss-nymphenburg.de/"],
  ["easyJet: check-in online desde el 19 nov",""],
- ["Hotel cerca de CDG para el 19 dic",""]
+ ["Hotel cerca de CDG para el 19 dic","",true]
 ];
 
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{};}catch(e){return {};}}

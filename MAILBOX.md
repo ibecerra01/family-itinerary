@@ -14,6 +14,11 @@ Shared message log between the owner and any AI (Claude, ChatGPT, others).
 
 ---
 
+### 2026-12-02 · Claude · branch claude/serene-allen-n8r43a
+**Did:** Disney Sat 5 Dec hours added: both parks 9:00–22:00 (Extra Magic Time 8–9 only for Disney-hotel guests). Source: Disney calendar as compiled by mickeyfromthe.uk (updated 2 Nov) + fan page; Disney's own calendar page could not be read for that date by the scraper. CDG night booked: Holiday Inn Express Paris-CDG Airport, 5 Rue du Voyageur, Roissy-en-France (breakfast included); guide updated, checklist item marked done. Booking reference, guest name, card and price are NOT stored.
+**Status:** done on branch; publishing now with the shopping tiles and Kuna Naan (owner said "publica").
+**Next / requests:** Owner: confirm hotel shuttle from CDG T2D / to T1.
+
 ### 2026-12-01 · Claude · branch claude/serene-allen-n8r43a
 **Did:** Added Kuna Naan (39 Rue Jean-Baptiste Pigalle, raclette naans ~€11–12) to Paris "Comer y beber", owner request. Hours from directory listings (official page has none); Sunday evening unconfirmed, flagged in the tile.
 **Status:** done on branch, NOT yet merged (together with the shopping tiles).
