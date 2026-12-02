@@ -144,14 +144,20 @@ equipaje: ["Equipaje", [
 };
 
 // Shopping priorities (owner's list). [priority, what, where, shop id in GUIDE_SHOPS]
+// Shopping priorities by city. [priority key (shared across cities), what, city key, shop id in GUIDE_SHOPS, store name]
 const SHOPLIST = [
- ["1","Intimissimi (IUMAN) · camiseta Extrafine Superior Cotton (en Italia: «100% Cotone Superior»)","Milán","iuman"],
- ["2","CALIDA · Balanced Day (MicroModal)","Múnich","calida"],
- ["3","Intimissimi (IUMAN) · camiseta Soft Silk","Milán","iuman"],
- ["4","Uniqlo · camiseta 100% Supima Cotton","París o Milán","uniqlo-opera"],
- ["5","Mango Man · camisa de lyocell tejido","París o Milán","mango-rivoli"],
- ["6","HAST (París) o Casa Boggi (Milán) · camisa de vestir de algodón fino","París o Milán","hast"]
+ ["4","Camiseta 100% Supima Cotton","paris","uniqlo-opera","Uniqlo Opéra o Rivoli"],
+ ["5","Camisa de lyocell tejido (Mango Man)","paris","mango-rivoli","Mango Rivoli"],
+ ["6","Camisa de vestir de algodón fino","paris","hast","HAST"],
+ ["2","Balanced Day (MicroModal)","munich","calida","CALIDA"],
+ ["1","Camiseta Extrafine Superior Cotton (en Italia: «100% Cotone Superior»)","milan","iuman","IUMAN Intimissimi"],
+ ["3","Camiseta Soft Silk","milan","iuman","IUMAN Intimissimi"],
+ ["4","Camiseta 100% Supima Cotton, si no se compró en París","milan","uniqlo-cordusio","Uniqlo Cordusio"],
+ ["5","Camisa de lyocell tejido, si no se compró en París","milan","mango-milano","Mango Galleria del Corso"],
+ ["6","Camisa de vestir de algodón fino (alternativa a HAST)","milan","boggi","Casa Boggi"]
 ];
+const SHOP_KEYS=[...new Set(SHOPLIST.map(x=>x[0]))];
+const SHOP_CITIES=[["paris","París"],["munich","Múnich"],["milan","Milán"]];
 const CHECKS = [
  ["Disneyland: entradas 1 día / 2 parques, sáb 5 dic","https://www.disneylandparis.com/",true],
  ["Torre Eiffel: cima por ascensor, dom 6 a las 10:30","https://www.toureiffel.paris/en"],
@@ -232,7 +238,7 @@ function checksDone(){return CHECKS.filter((c,i)=>c[2]||state.done[i]).length;}
 function drawTiles(){
  let h='<div class="dz-note">Resumen del viaje: planes de la familia, reservas y consejos de videos. Etiquetas:<div class="gd-legend">'+Object.keys(TAGS).map(tag).join("")+'</div>Lo marcado <b>Confirmar</b> o <b>Video</b> no es dato oficial: verificar antes de depender de ello.</div><div class="gd-grid">';
  TABS[state.tab][1].forEach((sec,i)=>{
-  const sub=sec[1]==="CHECK"?checksDone()+' de '+CHECKS.length+' listos':sec[1]==="SHOPLIST"?SHOPLIST.filter(x=>state.shop[x[0]]).length+' de '+SHOPLIST.length+' comprados':sec[1].length+(sec[1].length===1?' dato':' datos');
+  const sub=sec[1]==="CHECK"?checksDone()+' de '+CHECKS.length+' listos':sec[1]==="SHOPLIST"?SHOP_KEYS.filter(k=>state.shop[k]).length+' de '+SHOP_KEYS.length+' comprados':sec[1].length+(sec[1].length===1?' dato':' datos');
   h+='<button type="button" class="gd-tile" data-sec="'+i+'"><span class="gd-ico">'+(ICONS[sec[0]]||"📌")+'</span><span class="gd-tt">'+esc(sec[0])+'</span><span class="gd-sub">'+sub+'</span></button>';
  });
  body.innerHTML=h+'</div>';
@@ -244,8 +250,8 @@ function drawSection(sec){
   h+='<div class="dz-note" style="margin:0 0 6px">'+checksDone()+' de '+CHECKS.length+' listos · se guarda solo en este teléfono</div>';
   CHECKS.forEach((c,i)=>{h+='<div class="dz-row dz-prep"><label><input type="checkbox" data-gcheck="'+i+'"'+(c[2]||state.done[i]?" checked":"")+(c[2]?" disabled":"")+'><span>'+esc(c[0])+(c[2]?' <b style="color:#2e7d4f">· Comprado</b>':'')+'</span></label>'+(c[1]?'<a target="_blank" rel="noopener" href="'+c[1]+'">Abrir ↗</a>':'')+'</div>';});
  }else if(sec[1]==="SHOPLIST"){
-  h+='<div class="dz-note" style="margin:0 0 6px">Prioridades de compra de ropa ligera. Toca «Ver tienda» para ir a la ficha de la tienda en su ciudad. Se guarda solo en este teléfono.</div>';
-  SHOPLIST.forEach(x=>{const sh=(window.GUIDE_SHOPS||[]).find(f=>f.id===x[3]);h+='<div class="dz-row dz-prep"><label><input type="checkbox" data-shop="'+x[0]+'"'+(state.shop[x[0]]?" checked":"")+'><span><b>'+x[0]+'.</b> '+esc(x[1])+' <small style="color:#6b7a8c">· '+esc(x[2])+'</small></span></label>'+(sh?'<a href="#" data-goshop="'+sh.city+'">Ver tienda</a>':'')+'</div>';});
+  h+='<div class="dz-note" style="margin:0 0 6px">Por ciudad; el número es la prioridad. Lo que se puede comprar en París o en Milán aparece en ambas y se marca una sola vez. Toca «Ver tienda» para ir a la ficha. Se guarda solo en este teléfono.</div>';
+  SHOP_CITIES.forEach(c=>{h+='<div class="dz-land">'+c[1]+'</div>';SHOPLIST.filter(x=>x[2]===c[0]).forEach(x=>{h+='<div class="dz-row dz-prep"><label><input type="checkbox" data-shop="'+x[0]+'"'+(state.shop[x[0]]?" checked":"")+'><span><b>'+x[0]+'.</b> '+esc(x[1])+' <small style="color:#6b7a8c">· '+esc(x[4])+'</small></span></label><a href="#" data-goshop="'+c[0]+'">Ver tienda</a></div>';});});
  }else{
   if(sec[0]==="Comer y beber")h+=foodHtml(state.tab);
   if(sec[0]==="Compras")h+=shopsHtml(state.tab);

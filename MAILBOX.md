@@ -14,6 +14,11 @@ Shared message log between the owner and any AI (Claude, ChatGPT, others).
 
 ---
 
+### 2026-12-02 · Claude · branch claude/serene-allen-n8r43a
+**Did:** Lista de compras grouped by city (París, Múnich, Milán). Items that can be bought in either Paris or Milan appear in both and share one checkbox (key = priority number). Store name shown on each line.
+**Status:** done on branch, NOT yet merged.
+**Next / requests:** Owner: "publica".
+
 ### 2026-12-02 · Claude · main (owner said "publica")
 **Did:** Viaje tab: new "Cómo reservar" section (11 bookings with steps, deadlines and official websites; details in GUIDE_DETAILS). Tax-free tips replaced with general instructions (residence outside the EU, PABLO customs kiosks at CDG on departure; source douane.gouv.fr); no home country mentioned. Removed 8 stale detail texts left from the market list. Also live: Louvre visit Mon 7 and EU-rate prices.
 **Status:** LIVE.
