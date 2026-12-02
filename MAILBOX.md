@@ -15,6 +15,16 @@ Shared message log between the owner and any AI (Claude, ChatGPT, others).
 ---
 
 ### 2026-12-02 · Claude · branch claude/serene-allen-n8r43a
+**Did:** Prices updated: the family holds EU passports, and both the Louvre (€22) and Sainte-Chapelle (€16) give the EEA rate to EEA citizens OR residents (official pages). Tax-free tips now say refunds depend on residence outside the EU, so EU-passport holders need proof of non-EU residence. Nationality itself is not written on the site (only "tarifa UE/EEE").
+**Status:** done on branch, NOT yet merged (with the Louvre visit).
+**Next / requests:** Owner: "publica".
+
+### 2026-12-02 · Claude · branch claude/serene-allen-n8r43a
+**Did:** Owner wants to visit the Louvre inside. Mon 7: lunch shortened to 12:30–13:30; "Louvre exterior" replaced by "Museo del Louvre" 13:45–16:30 (official louvre.fr: Mon 9–18, closed Tue; non-EEA adult €32, under-18 free, timed slot recommended); Tuileries unchanged from 16:30. Added Louvre ticket to the bookings checklist.
+**Status:** done on branch, NOT yet merged.
+**Next / requests:** Owner: "publica" and book ticket.louvre.fr.
+
+### 2026-12-02 · Claude · branch claude/serene-allen-n8r43a
 **Did:** Disney Sat 5 Dec hours added: both parks 9:00–22:00 (Extra Magic Time 8–9 only for Disney-hotel guests). Source: Disney calendar as compiled by mickeyfromthe.uk (updated 2 Nov) + fan page; Disney's own calendar page could not be read for that date by the scraper. CDG night booked: Holiday Inn Express Paris-CDG Airport, 5 Rue du Voyageur, Roissy-en-France (breakfast included); guide updated, checklist item marked done. Booking reference, guest name, card and price are NOT stored.
 **Status:** done on branch; publishing now with the shopping tiles and Kuna Naan (owner said "publica").
 **Next / requests:** Owner: confirm hotel shuttle from CDG T2D / to T1.

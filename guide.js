@@ -21,6 +21,18 @@ viaje: ["Viaje", [
   ["Milán 12–19 · apartamento en zona Cadorna, con cocina y lavandería compartida","o"],
   ["CDG 19–20 · Holiday Inn Express Paris-CDG Airport, 5 Rue du Voyageur, Roissy-en-France · desayuno incluido","o","https://www.google.com/maps/search/?api=1&query=Holiday%20Inn%20Express%20Paris%20CDG%20Airport%2C%205%20Rue%20du%20Voyageur%2C%2095700%20Roissy-en-France"]]],
  ["Reservas y pendientes", "CHECK"],
+ ["Cómo reservar", [
+  ["Torre Eiffel (dom 6, ~10:30): cima por ascensor, 2 adultos + 1 niña. Solo en el sitio oficial. Reservar YA","o","https://www.toureiffel.paris/en"],
+  ["Sainte-Chapelle (lun 7, 10:00): tarifa UE/EEE €16 por adulto, niña gratis con horario. Reservar YA","o","https://www.sainte-chapelle.fr/en/"],
+  ["Louvre (lun 7, ~13:45): tarifa UE/EEE €22 por adulto, niña gratis con horario. Reservar YA","o","https://ticket.louvre.fr/en"],
+  ["Notre-Dame (lun 7): gratis y opcional; las franjas abren máx. 2 días antes, desde el sáb 5","o","https://www.notredamedeparis.fr/visiter/reserver-gratuitement/"],
+  ["Himmelswerkstatt (mié 9, Múnich): taller gratuito 6–12 años; reserva abierta desde el 29 nov. Reservar YA","o","https://www.kindermuseum-muenchen.de/"],
+  ["Deutsches Museum (jue 10): entrada familiar online con horario","o","https://www.deutsches-museum.de/"],
+  ["Nymphenburg (vie 11, opcional): solo con entrada con horario","o","https://www.schloss-nymphenburg.de/"],
+  ["Cena bávara (Múnich, una noche): Augustiner-Keller, reservar online o por teléfono","s","https://www.augustinerkeller.de/en"],
+  ["Restaurante con mesa en Disney (opcional): en la app o el sitio, hasta 2 meses antes","o","https://www.disneylandparis.com/en-usd/dining/advance-table-booking"],
+  ["Check-in easyJet (sáb 19): abierto desde el 19 nov hasta 2 h antes; la entrega de maletas cierra 14:30","o","https://www.easyjet.com/"],
+  ["Tarjetas Navigo Easy (3): se compran al llegar a CDG el vie 4, en máquinas grandes o taquilla","o","https://www.iledefrance-mobilites.fr/titres-et-tarifs/supports/passe-navigo-easy"]]],
  ["Lista de compras", "SHOPLIST"]
 ]],
 paris: ["París", [
@@ -44,10 +56,10 @@ paris: ["París", [
   ["Ruta de luces gratis: Champs-Élysées, Avenue Montaigne (Dior, n.º 30), Concorde y Place Vendôme (a ~10 min a pie de Tullerías)","v"],
   ["Galeries Lafayette, domingo 11:00–20:00. Terraza gratis y abierta en invierno (con pista de hielo); cierra con lluvia o viento","o","https://haussmann.galerieslafayette.com/en/the-terrace-at-galeries-lafayette/"],
   ["Galeries Lafayette (dom 6): vitrinas afuera, árbol bajo la cúpula, baños y cafetería en el piso 6","v"],
-  ["Pedir reembolso de impuestos (tax free) en Galeries Lafayette con pasaporte si la compra supera el mínimo","v"],
+  ["Pedir reembolso de impuestos (tax free) en Galeries Lafayette si la compra supera el mínimo (solo para quien vive fuera de la UE)","v"],
   ["Torre Eiffel: destella 5 min al inicio de cada hora desde el anochecer; en invierno el último es a las 23:00","o","https://www.toureiffel.paris/fr/le-monument/illuminations"],
   ["Notre-Dame: entrada gratis; reserva opcional solo en el sitio o la app oficial, abre como máximo 2 días antes. No pagar a terceros","o","https://www.notredamedeparis.fr/visiter/reserver-gratuitement/"],
-  ["Sainte-Chapelle: menores de 18 gratis, adultos €22, 9:00–17:00 en invierno; reservar horario también para la niña","o","https://www.sainte-chapelle.fr/visiter/informations-pratiques"]]],
+  ["Sainte-Chapelle: €16 por adulto con tarifa UE/EEE (ciudadanos o residentes; €22 el resto), menores de 18 gratis, 9:00–17:00 en invierno; reservar horario también para la niña y llevar pasaporte o DNI de la UE","o","https://www.sainte-chapelle.fr/visiter/informations-pratiques"]]],
  ["Comer y beber", [
   ["En los mercados: raclette, tartiflette, crepe de Nutella y banana, gofres, castañas, vin chaud y chocolate caliente para la niña","v"],
   ["Platos de invierno en bistró: coq au vin, cassoulet, choucroute, tarte tatin, profiteroles","v"],
@@ -56,7 +68,7 @@ paris: ["París", [
  ["Compras", [
   ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
   ["En diciembre puede haber poca ropa de verano (camisas muy ligeras); ropa interior y camisetas básicas suelen estar todo el año","s"],
-  ["Tax free: residentes fuera de la UE pueden pedir el formulario de devolución de IVA con pasaporte si la compra supera el mínimo por tienda","s"]]],
+  ["Tax free (devolución de IVA): es para quien vive fuera de la UE. En la tienda pedir el formulario con un pasaporte y prueba de residencia fuera de la UE; al salir de Europa, validarlo en aduana (kioscos PABLO en CDG) antes de facturar, con tickets y artículos sin usar","o","https://www.douane.gouv.fr/fiche/detaxe-tax-free-shopping"]]],
  ["Avisos", [
   ["En Francia el paracetamol y el ibuprofeno solo se venden en farmacia, detrás del mostrador: traerlos de casa","o","https://ansm.sante.fr/dossiers-thematiques/les-anti-inflammatoires-non-steroidiens-ains-ibuprofene-ketoprofene-acide-acetylsalicylique"],
   ["Baños públicos de pago (~€2) cerca de Notre-Dame; usar los de museos, tiendas grandes y cafés","v"]]]
@@ -81,7 +93,7 @@ munich: ["Múnich", [
  ["Compras", [
   ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
   ["En diciembre puede haber poca ropa de verano (camisas muy ligeras); ropa interior y camisetas básicas suelen estar todo el año","s"],
-  ["Tax free: residentes fuera de la UE pueden pedir el formulario de devolución de IVA con pasaporte si la compra supera el mínimo por tienda","s"]]],
+  ["Tax free (devolución de IVA): es para quien vive fuera de la UE. En la tienda pedir el formulario con un pasaporte y prueba de residencia fuera de la UE; al salir de Europa, validarlo en aduana (kioscos PABLO en CDG) antes de facturar, con tickets y artículos sin usar","o","https://www.douane.gouv.fr/fiche/detaxe-tax-free-shopping"]]],
  ["Horarios clave", [
   ["Glockenspiel: 11:00 y 12:00","o","https://www.muenchen.de/sehenswuerdigkeiten/glockenspiel"],
   ["LEGO Store: lun–sáb 10:00–20:00, cerrado domingo","o","https://www.lego.com/de-de/stores/store/munchen-zentrum"],
@@ -105,7 +117,7 @@ milan: ["Milán", [
  ["Compras", [
   ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
   ["En diciembre puede haber poca ropa de verano (camisas muy ligeras); ropa interior y camisetas básicas suelen estar todo el año","s"],
-  ["Tax free: residentes fuera de la UE pueden pedir el formulario de devolución de IVA con pasaporte si la compra supera el mínimo por tienda","s"]]],
+  ["Tax free (devolución de IVA): es para quien vive fuera de la UE. En la tienda pedir el formulario con un pasaporte y prueba de residencia fuera de la UE; al salir de Europa, validarlo en aduana (kioscos PABLO en CDG) antes de facturar, con tickets y artículos sin usar","o","https://www.douane.gouv.fr/fiche/detaxe-tax-free-shopping"]]],
  ["Salida (sáb 19)", [
   ["Malpensa Express desde Cadorna llega a T2: ~43 min, cada 30 min","o","https://www.malpensaexpress.it/en/lines-and-timetable/how-to-reach-malpensa/reaching-terminal-2/"],
   ["Entrega de maletas 12:30–14:30 en Malpensa T2: tomar el tren hacia las 12:30","o"],
@@ -143,7 +155,8 @@ const SHOPLIST = [
 const CHECKS = [
  ["Disneyland: entradas 1 día / 2 parques, sáb 5 dic","https://www.disneylandparis.com/",true],
  ["Torre Eiffel: cima por ascensor, dom 6 a las 10:30","https://www.toureiffel.paris/en"],
- ["Sainte-Chapelle: lun 7 a las 10:00 (2 adultos + 1 gratis)","https://www.sainte-chapelle.fr/en/"],
+ ["Sainte-Chapelle: lun 7 a las 10:00 (2 adultos tarifa UE €16 + niña gratis)","https://www.sainte-chapelle.fr/en/"],
+ ["Louvre: entradas con horario lun 7 ~13:45 (2 adultos tarifa UE/EEE €22 + niña gratis)","https://ticket.louvre.fr/en"],
  ["Notre-Dame: reserva gratuita opcional (abre máx. 2 días antes)","https://www.notredamedeparis.fr/visiter/reserver-gratuitement/"],
  ["Disney: restaurante con mesa (opcional)",""],
  ["Comprar 3 tarjetas Navigo Easy al llegar a CDG",""],
@@ -176,7 +189,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!shell.hidden)goBac
 shell.querySelectorAll("[data-gtab]").forEach(b=>b.onclick=()=>{state.tab=b.dataset.gtab;if(state.sec>=0&&history.state&&history.state.fi==="guide-sec"){history.back();return;}state.sec=-1;save();draw();body.scrollTop=0;});
 if(history.state&&history.state.fi)history.replaceState(null,"");
 
-const ICONS={"Días de traslado (horarios locales)":"✈️","Alojamiento":"🏨","Reservas y pendientes":"✅","Moverse":"🚇","Mercados y luces de Navidad":"🎄","Mercados":"🎄","Comer y beber":"☕","Avisos":"⚠️","Horarios clave":"🕘","Decisiones pendientes":"🤔","Llegada (sáb 12)":"🚆","Plan":"🗺️","Salida (sáb 19)":"🧳","Ropa":"🧥","Salud y bolso del día":"💊","Electricidad y documentos":"🔌","Apps para instalar":"📱","Compras":"🛍️","Lista de compras":"🧺"};
+const ICONS={"Días de traslado (horarios locales)":"✈️","Alojamiento":"🏨","Reservas y pendientes":"✅","Moverse":"🚇","Mercados y luces de Navidad":"🎄","Mercados":"🎄","Comer y beber":"☕","Avisos":"⚠️","Horarios clave":"🕘","Decisiones pendientes":"🤔","Llegada (sáb 12)":"🚆","Plan":"🗺️","Salida (sáb 19)":"🧳","Ropa":"🧥","Salud y bolso del día":"💊","Electricidad y documentos":"🔌","Apps para instalar":"📱","Compras":"🛍️","Lista de compras":"🧺","Cómo reservar":"🎟️"};
 function tag(t){const x=TAGS[t]||TAGS.s;return '<span class="gd-tag" style="background:'+x[1]+'">'+x[0]+'</span>';}
 function detailFor(text){const D=window.GUIDE_DETAILS||{};for(const k in D){if(text.startsWith(k))return D[k];}return "";}
 function itemHtml(it){
