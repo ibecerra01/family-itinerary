@@ -13,14 +13,15 @@ viaje: ["Viaje", [
   ["Vie 4 · Llegada a París CDG a las 11:35","o"],
   ["Mar 8 · Salir del hotel 14:00–14:15 · CDG 18:20 → Múnich 19:45","o"],
   ["Sáb 12 · Tren Múnich Hbf 9:23 → Verona 15:01 (cambio de 61 min) → Milano Centrale 16:02 → 17:15 · primera clase, mesa para 3","o"],
-  ["Sáb 19 · Milán Malpensa T2 15:30 → París CDG T2D 17:05 · noche cerca de CDG","o"],
+  ["Sáb 19 · Milán Malpensa T2 15:30 → París CDG T2D 17:05 · noche en Roissy-en-France","o"],
   ["Dom 20 · Vuelo de regreso desde CDG Terminal 1 (United) a las 13:25","o","https://www.parisaeroport.fr/en/passengers/flights/airlines/airline?airline=UA"]]],
  ["Alojamiento", [
   ["París 4–8 · Le Ruisseau, 137 Avenue Gallieni, Saint-Mandé · desayuno incluido","o","https://www.leruisseau.fr/"],
   ["Múnich 8–12 · hotel a pocos minutos a pie de la estación central","o"],
   ["Milán 12–19 · apartamento en zona Cadorna, con cocina y lavandería compartida","o"],
-  ["CDG 19–20 · por reservar · zona Roissypole (tren CDGVAL gratis a las terminales)","s"]]],
- ["Reservas y pendientes", "CHECK"]
+  ["CDG 19–20 · Holiday Inn Express Paris-CDG Airport, 5 Rue du Voyageur, Roissy-en-France · desayuno incluido","o","https://www.google.com/maps/search/?api=1&query=Holiday%20Inn%20Express%20Paris%20CDG%20Airport%2C%205%20Rue%20du%20Voyageur%2C%2095700%20Roissy-en-France"]]],
+ ["Reservas y pendientes", "CHECK"],
+ ["Lista de compras", "SHOPLIST"]
 ]],
 paris: ["París", [
  ["Moverse", [
@@ -52,6 +53,10 @@ paris: ["París", [
   ["Platos de invierno en bistró: coq au vin, cassoulet, choucroute, tarte tatin, profiteroles","v"],
   ["Mercados locales: galette-saucisse y comida casera; en Aligre (mar 8) desayuno con pan, quesos y frutas","v"],
   ["Comer barato: supermercados tipo Franprix tienen comida lista y microondas","v"]]],
+ ["Compras", [
+  ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
+  ["En diciembre puede haber poca ropa de verano (camisas muy ligeras); ropa interior y camisetas básicas suelen estar todo el año","s"],
+  ["Tax free: residentes fuera de la UE pueden pedir el formulario de devolución de IVA con pasaporte si la compra supera el mínimo por tienda","s"]]],
  ["Avisos", [
   ["En Francia el paracetamol y el ibuprofeno solo se venden en farmacia, detrás del mostrador: traerlos de casa","o","https://ansm.sante.fr/dossiers-thematiques/les-anti-inflammatoires-non-steroidiens-ains-ibuprofene-ketoprofene-acide-acetylsalicylique"],
   ["Baños públicos de pago (~€2) cerca de Notre-Dame; usar los de museos, tiendas grandes y cafés","v"]]]
@@ -73,6 +78,10 @@ munich: ["Múnich", [
   ["En mercados: Lebkuchen, almendras garrapiñadas, Kartoffelpuffer","s"],
   ["Adultos: Glühwein, Helles, Weißbier o Radler. Feuerzangenbowle lleva más alcohol","s"],
   ["Niña: Kinderpunsch, chocolate caliente o Apfelschorle","s"]]],
+ ["Compras", [
+  ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
+  ["En diciembre puede haber poca ropa de verano (camisas muy ligeras); ropa interior y camisetas básicas suelen estar todo el año","s"],
+  ["Tax free: residentes fuera de la UE pueden pedir el formulario de devolución de IVA con pasaporte si la compra supera el mínimo por tienda","s"]]],
  ["Horarios clave", [
   ["Glockenspiel: 11:00 y 12:00","o","https://www.muenchen.de/sehenswuerdigkeiten/glockenspiel"],
   ["LEGO Store: lun–sáb 10:00–20:00, cerrado domingo","o","https://www.lego.com/de-de/stores/store/munchen-zentrum"],
@@ -93,6 +102,10 @@ milan: ["Milán", [
  ["Plan", [
   ["Itinerario pendiente: Duomo, Castello Sforzesco (junto a Cadorna), Brera y mercados navideños","s"],
   ["Excursiones posibles: lago de Como, Bérgamo, Turín o los Alpes; elegir 1–2 días","s"]]],
+ ["Compras", [
+  ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
+  ["En diciembre puede haber poca ropa de verano (camisas muy ligeras); ropa interior y camisetas básicas suelen estar todo el año","s"],
+  ["Tax free: residentes fuera de la UE pueden pedir el formulario de devolución de IVA con pasaporte si la compra supera el mínimo por tienda","s"]]],
  ["Salida (sáb 19)", [
   ["Malpensa Express desde Cadorna llega a T2: ~43 min, cada 30 min","o","https://www.malpensaexpress.it/en/lines-and-timetable/how-to-reach-malpensa/reaching-terminal-2/"],
   ["Entrega de maletas 12:30–14:30 en Malpensa T2: tomar el tren hacia las 12:30","o"],
@@ -118,6 +131,15 @@ equipaje: ["Equipaje", [
 ]]
 };
 
+// Shopping priorities (owner's list). [priority, what, where, shop id in GUIDE_SHOPS]
+const SHOPLIST = [
+ ["1","Intimissimi (IUMAN) · camiseta Extrafine Superior Cotton (en Italia: «100% Cotone Superior»)","Milán","iuman"],
+ ["2","CALIDA · Balanced Day (MicroModal)","Múnich","calida"],
+ ["3","Intimissimi (IUMAN) · camiseta Soft Silk","Milán","iuman"],
+ ["4","Uniqlo · camiseta 100% Supima Cotton","París o Milán","uniqlo-opera"],
+ ["5","Mango Man · camisa de lyocell tejido","París o Milán","mango-rivoli"],
+ ["6","HAST (París) o Casa Boggi (Milán) · camisa de vestir de algodón fino","París o Milán","hast"]
+];
 const CHECKS = [
  ["Disneyland: entradas 1 día / 2 parques, sáb 5 dic","https://www.disneylandparis.com/",true],
  ["Torre Eiffel: cima por ascensor, dom 6 a las 10:30","https://www.toureiffel.paris/en"],
@@ -130,11 +152,11 @@ const CHECKS = [
  ["Múnich: cena bávara reservada",""],
  ["Nymphenburg: entrada con horario (obligatoria si se visita)","https://www.schloss-nymphenburg.de/"],
  ["easyJet: check-in online desde el 19 nov",""],
- ["Hotel cerca de CDG para el 19 dic",""]
+ ["Hotel cerca de CDG para el 19 dic","",true]
 ];
 
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{};}catch(e){return {};}}
-const state = Object.assign({tab:"viaje",done:{},sec:-1}, load());
+const state = Object.assign({tab:"viaje",done:{},sec:-1,shop:{}}, load());
 function save(){try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 
@@ -154,7 +176,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!shell.hidden)goBac
 shell.querySelectorAll("[data-gtab]").forEach(b=>b.onclick=()=>{state.tab=b.dataset.gtab;if(state.sec>=0&&history.state&&history.state.fi==="guide-sec"){history.back();return;}state.sec=-1;save();draw();body.scrollTop=0;});
 if(history.state&&history.state.fi)history.replaceState(null,"");
 
-const ICONS={"Días de traslado (horarios locales)":"✈️","Alojamiento":"🏨","Reservas y pendientes":"✅","Moverse":"🚇","Mercados y luces de Navidad":"🎄","Mercados":"🎄","Comer y beber":"☕","Avisos":"⚠️","Horarios clave":"🕘","Decisiones pendientes":"🤔","Llegada (sáb 12)":"🚆","Plan":"🗺️","Salida (sáb 19)":"🧳","Ropa":"🧥","Salud y bolso del día":"💊","Electricidad y documentos":"🔌","Apps para instalar":"📱"};
+const ICONS={"Días de traslado (horarios locales)":"✈️","Alojamiento":"🏨","Reservas y pendientes":"✅","Moverse":"🚇","Mercados y luces de Navidad":"🎄","Mercados":"🎄","Comer y beber":"☕","Avisos":"⚠️","Horarios clave":"🕘","Decisiones pendientes":"🤔","Llegada (sáb 12)":"🚆","Plan":"🗺️","Salida (sáb 19)":"🧳","Ropa":"🧥","Salud y bolso del día":"💊","Electricidad y documentos":"🔌","Apps para instalar":"📱","Compras":"🛍️","Lista de compras":"🧺"};
 function tag(t){const x=TAGS[t]||TAGS.s;return '<span class="gd-tag" style="background:'+x[1]+'">'+x[0]+'</span>';}
 function detailFor(text){const D=window.GUIDE_DETAILS||{};for(const k in D){if(text.startsWith(k))return D[k];}return "";}
 function itemHtml(it){
@@ -183,11 +205,21 @@ function marketsHtml(cityKey){
   +'<details class="gd-why"><summary>Por qué ir</summary><p>'+esc(f.why)+'</p><p class="gd-src">'+esc(f.address)+'</p></details>'
   +'<div class="gd-acts"><a class="dz-btn" target="_blank" rel="noopener" href="'+mapsUrl(f)+'">📍 Ver dónde</a>'+(f.url?'<a class="dz-btn" target="_blank" rel="noopener" href="'+esc(f.url)+'">Oficial ↗</a>':'')+'</div></div></div>';}).join("")+'</div><div class="dz-land">Consejos</div>';
 }
+function shopsHtml(cityKey){
+ const list=(window.GUIDE_SHOPS||[]).filter(f=>f.city===cityKey);if(!list.length)return "";
+ return '<div class="dz-land">Tiendas</div><div class="gd-food">'+list.map(f=>'<div class="gd-place">'
+  +'<div class="gd-ph noimg"><span>'+esc(f.emoji||"🛍️")+'</span>'+(f.prio?'<em class="gd-badge" style="background:#7a3e9d">Prioridad '+esc(f.prio)+'</em>':'')+'</div>'
+  +'<div class="gd-pb"><b>'+esc(f.name)+'</b><small>'+esc(f.when)+'</small><p><b style="font-size:13px">Buscar:</b> '+esc(f.look)+'</p>'
+  +'<p class="gd-src">🕘 '+esc(f.hours)+'</p>'
+  +(f.products&&f.products.length?'<p class="gd-src">'+f.products.map(x=>'<a target="_blank" rel="noopener" href="'+esc(x[1])+'">'+esc(x[0])+' ↗</a>').join(' · ')+'</p>':'')
+  +'<details class="gd-why"><summary>Por qué</summary><p>'+esc(f.why)+'</p><p class="gd-src">'+esc(f.address)+'</p></details>'
+  +'<div class="gd-acts"><a class="dz-btn" target="_blank" rel="noopener" href="'+mapsUrl(f)+'">📍 Ver dónde</a>'+(f.url?'<a class="dz-btn" target="_blank" rel="noopener" href="'+esc(f.url)+'">Tienda ↗</a>':'')+'</div></div></div>').join("")+'</div><div class="dz-land">Consejos</div>';
+}
 function checksDone(){return CHECKS.filter((c,i)=>c[2]||state.done[i]).length;}
 function drawTiles(){
  let h='<div class="dz-note">Resumen del viaje: planes de la familia, reservas y consejos de videos. Etiquetas:<div class="gd-legend">'+Object.keys(TAGS).map(tag).join("")+'</div>Lo marcado <b>Confirmar</b> o <b>Video</b> no es dato oficial: verificar antes de depender de ello.</div><div class="gd-grid">';
  TABS[state.tab][1].forEach((sec,i)=>{
-  const sub=sec[1]==="CHECK"?checksDone()+' de '+CHECKS.length+' listos':sec[1].length+(sec[1].length===1?' dato':' datos');
+  const sub=sec[1]==="CHECK"?checksDone()+' de '+CHECKS.length+' listos':sec[1]==="SHOPLIST"?SHOPLIST.filter(x=>state.shop[x[0]]).length+' de '+SHOPLIST.length+' comprados':sec[1].length+(sec[1].length===1?' dato':' datos');
   h+='<button type="button" class="gd-tile" data-sec="'+i+'"><span class="gd-ico">'+(ICONS[sec[0]]||"📌")+'</span><span class="gd-tt">'+esc(sec[0])+'</span><span class="gd-sub">'+sub+'</span></button>';
  });
  body.innerHTML=h+'</div>';
@@ -198,8 +230,12 @@ function drawSection(sec){
  if(sec[1]==="CHECK"){
   h+='<div class="dz-note" style="margin:0 0 6px">'+checksDone()+' de '+CHECKS.length+' listos · se guarda solo en este teléfono</div>';
   CHECKS.forEach((c,i)=>{h+='<div class="dz-row dz-prep"><label><input type="checkbox" data-gcheck="'+i+'"'+(c[2]||state.done[i]?" checked":"")+(c[2]?" disabled":"")+'><span>'+esc(c[0])+(c[2]?' <b style="color:#2e7d4f">· Comprado</b>':'')+'</span></label>'+(c[1]?'<a target="_blank" rel="noopener" href="'+c[1]+'">Abrir ↗</a>':'')+'</div>';});
+ }else if(sec[1]==="SHOPLIST"){
+  h+='<div class="dz-note" style="margin:0 0 6px">Prioridades de compra de ropa ligera. Toca «Ver tienda» para ir a la ficha de la tienda en su ciudad. Se guarda solo en este teléfono.</div>';
+  SHOPLIST.forEach(x=>{const sh=(window.GUIDE_SHOPS||[]).find(f=>f.id===x[3]);h+='<div class="dz-row dz-prep"><label><input type="checkbox" data-shop="'+x[0]+'"'+(state.shop[x[0]]?" checked":"")+'><span><b>'+x[0]+'.</b> '+esc(x[1])+' <small style="color:#6b7a8c">· '+esc(x[2])+'</small></span></label>'+(sh?'<a href="#" data-goshop="'+sh.city+'">Ver tienda</a>':'')+'</div>';});
  }else{
   if(sec[0]==="Comer y beber")h+=foodHtml(state.tab);
+  if(sec[0]==="Compras")h+=shopsHtml(state.tab);
   if(sec[0]==="Mercados y luces de Navidad"||sec[0]==="Mercados")h+=marketsHtml(state.tab);
   sec[1].forEach(it=>{h+=itemHtml(it);});
  }
@@ -207,6 +243,8 @@ function drawSection(sec){
  body.querySelectorAll("img[data-wiki]").forEach(im=>{im.onerror=()=>im.remove();wikiPhoto(im.dataset.wiki,im);});
  body.querySelector("[data-back]").onclick=goBack;
  body.querySelectorAll("[data-gcheck]").forEach(c=>c.onchange=()=>{if(c.checked)state.done[c.dataset.gcheck]=true;else delete state.done[c.dataset.gcheck];save();draw();});
+ body.querySelectorAll("[data-shop]").forEach(c=>c.onchange=()=>{if(c.checked)state.shop[c.dataset.shop]=true;else delete state.shop[c.dataset.shop];save();draw();});
+ body.querySelectorAll("[data-goshop]").forEach(a=>a.onclick=e=>{e.preventDefault();state.tab=a.dataset.goshop;state.sec=TABS[state.tab][1].findIndex(x=>x[0]==="Compras");save();history.replaceState({fi:"guide-sec"},"");draw();body.scrollTop=0;});
 }
 function draw(){
  shell.querySelectorAll("[data-gtab]").forEach(b=>b.classList.toggle("on",b.dataset.gtab===state.tab));

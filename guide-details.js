@@ -14,7 +14,7 @@ window.GUIDE_DETAILS = {
 "Sáb 19 · Milán Malpensa":"La entrega de maletas cierra a las 14:30, una hora antes del vuelo. El Malpensa Express sale de Cadorna, junto al apartamento. Se llega a CDG T2D: por eso conviene un hotel en Roissypole, conectado con el tren gratuito CDGVAL.",
 "Dom 20 · Vuelo de regreso":"United opera en la Terminal 1 (Paris Aéroport). Desde Roissypole se llega en CDGVAL en pocos minutos.",
 "París 4–8 · Le Ruisseau":"A pasos de la estación Saint-Mandé (línea 1) y cerca de Vincennes (RER A directo a Disney): buena base para todo el plan de París.",
-"CDG 19–20":"Roissypole está entre las terminales 1 y 2 y conecta con el CDGVAL, tren gratuito cada pocos minutos. Evita depender de taxis la mañana del vuelo.",
+"CDG 19–20":"Reservado: habitación con cama doble y sofá cama, desayuno incluido. Queda en Roissy-en-France, junto al aeropuerto. Confirmar con el hotel cómo llegar desde la terminal 2D (llegada) y hacia la terminal 1 (vuelo del domingo): traslado del hotel o bus local. Hay una tasa municipal que se paga en el hotel.",
 // ---------------- París · Moverse ----------------
 "Una tarjeta Navigo Easy":"Cada persona necesita su propia tarjeta: no se puede pasar una tarjeta dos veces para dos personas. Es anónima (sin foto) y se recarga en máquinas o taquillas. Fuente: IDFM y videos «How to Buy Metro Tickets in Paris» y «What Paris Locals Know About the Metro».",
 "Comprarlas en CDG":"Ambos videos coinciden: la app IDF Mobilités a menudo no se instala o no acepta números extranjeros. Las máquinas grandes venden tarjetas y billetes; las pequeñas con lector morado solo recargan. Las taquillas con personal también venden.",
@@ -117,6 +117,7 @@ window.GUIDE_FOOD = [
 "why": "El plan familiar lo propone como comida tardía o cena temprana al bajar de Montmartre hacia Pigalle. Es muy pequeño: conviene reservar o ir temprano.",
 "hours": "Mediodía y noche, abre domingo (según TheFork; por confirmar)."
 },
+{"id": "kuna", "city": "paris", "emoji": "🧀", "name": "Kuna Naan · Pigalle", "when": "Dom 6 · Pigalle (junto al Moulin Rouge)", "address": "39 Rue Jean-Baptiste Pigalle, 75009 Paris", "url": "https://kuna-family.com/pages/kuna-naan-pigalle", "image": "", "desc": "Street food india: naans caseros rellenos y cubiertos de raclette fundida (pollo o carne deshilachada); ~€11–12 por naan.", "why": "Elegido por la familia (video en redes: «meilleur qu'avant»). Queda al bajar de Montmartre hacia Pigalle el domingo 6. Ojo con el horario: el domingo solo está confirmado el mediodía (11:30–14:30); si abre el domingo por la noche (desde ~18:30), sirve como cena temprana antes de Galeries Lafayette (cierra 20:00). El lunes abre mediodía y noche. Es una alternativa a Disco Burgers, en la misma zona.", "hours": "Lun–mar 11:30–14:30 y 18:30–22:00 · mié–vie 11:30–14:45 y 18:30–22:00 · sáb 11:30–14:45 y 18:00–22:00 · dom 11:30–14:30, noche por confirmar (listados no oficiales)."},
 {
 "id": "flanerie",
 "city": "paris",
@@ -419,5 +420,176 @@ window.GUIDE_MARKETS = [
 "url": "https://maerchenbazar.de/",
 "desc": "Mercado familiar con carpas de circo, carrusel, cuentos y talleres.",
 "why": "Plan de Múnich: cierre del viernes 11 tras BMW Welt y Olympiapark; «un final más entretenido para la niña que otro museo». Entrada libre."
+}
+];
+
+// Shopping tiles (owner's light-fabric shopping list; verified against official store pages 2026-11-26 unless noted)
+window.GUIDE_SHOPS = [
+{
+"id": "uniqlo-opera",
+"city": "paris",
+"emoji": "👕",
+"prio": "4",
+"name": "UNIQLO Opéra",
+"when": "Dom 6 · junto a Galeries Lafayette",
+"address": "17 Rue Scribe, 75009 Paris",
+"hours": "Lun–sáb 10:00–20:00 · dom 11:00–20:00 (oficial)",
+"url": "https://map.uniqlo.com/fr/fr/detail/10800502",
+"look": "Camiseta 100% algodón Supima (€19,90). No confundir con la línea Uniqlo U, de algodón más grueso.",
+"products": [
+[
+"Camiseta Supima",
+"https://www.uniqlo.com/fr/fr/products/E455365-000/00"
+]
+],
+"why": "Recomendación personal de compras (telas suaves y ligeras). Queda a pasos de Galeries Lafayette, en el plan del domingo 6, y abre el domingo."
+},
+{
+"id": "hast",
+"city": "paris",
+"emoji": "👔",
+"prio": "6",
+"name": "HAST Montorgueil",
+"when": "Dom 6 (14:30–18:30) o lun 7 · Sentier",
+"address": "47 Rue d'Aboukir, 75002 Paris",
+"hours": "Lun–sáb 11:00–19:30 · domingo especial 6 dic 14:30–18:30 (oficial)",
+"url": "https://www.hastparis.com/pages/hast-montorgueil",
+"look": "Camisa de popelina de algodón: pedir la tela más ligera y suave, corte clásico. Útil para la oficina.",
+"products": [],
+"why": "Recomendación personal de compras (telas suaves y ligeras). Camisero francés especializado. Normalmente cierra los domingos, pero abre el domingo 6 por Navidad; metro Sentier o Étienne Marcel, cerca de los Grands Boulevards."
+},
+{
+"id": "uniqlo-rivoli",
+"city": "paris",
+"emoji": "👕",
+"prio": "4",
+"name": "UNIQLO Rivoli (La Samaritaine)",
+"when": "Lun 7 · junto al Louvre",
+"address": "67-73 Rue de Rivoli, 75001 Paris",
+"hours": "Todos los días 10:00–20:00 (oficial)",
+"url": "https://map.uniqlo.com/fr/fr/detail/10800527",
+"look": "Camiseta 100% algodón Supima (€19,90).",
+"products": [
+[
+"Camiseta Supima",
+"https://www.uniqlo.com/fr/fr/products/E455365-000/00"
+]
+],
+"why": "Recomendación personal de compras (telas suaves y ligeras). En el edificio renovado de La Samaritaine, entre Notre-Dame y el Louvre: encaja en el recorrido del lunes 7."
+},
+{
+"id": "mango-rivoli",
+"city": "paris",
+"emoji": "🧥",
+"prio": "5",
+"name": "Mango · Rivoli",
+"when": "Lun 7 · Hôtel de Ville (línea 1)",
+"address": "82 Rue de Rivoli, 75004 Paris",
+"hours": "Lun–vie 10:00–20:00 · sáb 10:00–21:00 · dom 11:00–20:00 (oficial)",
+"url": "https://shop.mango.com/fr/fr/stores/paris/82-rue-de-rivoli-4eme-hotel-de-ville/10218",
+"look": "Camisas casuales de lyocell tejido (Mango Man).",
+"products": [],
+"why": "Recomendación personal de compras (telas suaves y ligeras). Tiene sección de hombre; queda en la línea 1, cerca de Notre-Dame y el Barrio Latino."
+},
+{
+"id": "calida",
+"city": "munich",
+"emoji": "🩲",
+"prio": "2",
+"name": "CALIDA · Rindermarkt",
+"when": "Mié 9 · junto a Marienplatz y Viktualienmarkt",
+"address": "Rindermarkt 1, 80331 München",
+"hours": "Lun–jue 10:00–18:30 · vie 10:00–20:00 · sáb 10:00–18:00 · dom cerrado (listado no oficial, por confirmar)",
+"url": "https://www.calida.com/de-de/storefinder",
+"look": "Balanced Day (TENCEL Modal y SeaCell: tacto sedoso) y Natural Cooling (TENCEL Lyocell): ropa interior y camisetas ligeras. Tocar ambas.",
+"products": [
+[
+"Balanced Day · slip",
+"https://www.calida.com/en-de/p/slip-p-22985/"
+],
+[
+"Natural Cooling · camiseta sin mangas",
+"https://www.calida.com/de-de/p/tank-top-p-12446/"
+],
+[
+"Colección hombre",
+"https://www.calida.com/de-de/cms/herren-basic-kollektion/"
+]
+],
+"why": "Recomendación personal de compras (telas suaves y ligeras). Primera parada sugerida en Múnich: Balanced Day es de lo más cercano a la recomendación de MicroModal. Queda en el recorrido del miércoles 9, entre Marienplatz y Viktualienmarkt."
+},
+{
+"id": "iuman",
+"city": "milan",
+"emoji": "⭐",
+"prio": "1 y 3",
+"name": "IUMAN Intimissimi Uomo",
+"when": "Centro · Galleria Pattari (Duomo)",
+"address": "Galleria Pattari 2, 20122 Milano",
+"hours": "Todos los días 10:00–20:30 (oficial)",
+"url": "https://www.intimissimi.com/it/negozi/lombardia/milano/milano_galleria_pattari_2/IQ54.html",
+"look": "1) Camiseta Soft Silk (81% modal, 14% seda; €35,90). 2) Extrafine Superior Cotton: en el sitio italiano aparece como «T-Shirt in 100% Cotone Superior»; preguntar por ambos nombres. 3) Pima: la versión italiana es Pima elástica (93% algodón, 7% elastano), no 100%.",
+"products": [
+[
+"Soft Silk",
+"https://www.intimissimi.com/it/product/t-shirt_in_soft_silk-CMU23A.html"
+],
+[
+"100% Cotone Superior",
+"https://www.intimissimi.com/it/product/t-shirt_in_100_cotone_superior-CMU12G.html"
+],
+[
+"Cotone Pima",
+"https://www.intimissimi.com/it/product/t-shirt_in_cotone_pima_elasticizzato-CMU12A.html"
+]
+],
+"why": "Recomendación personal de compras (telas suaves y ligeras). La tienda más prometedora del viaje para comparar telas suaves: algodón extrafino (tacto de camiseta gastada) contra modal y seda (tacto liso y sedoso)."
+},
+{
+"id": "uniqlo-cordusio",
+"city": "milan",
+"emoji": "👕",
+"prio": "4",
+"name": "UNIQLO Cordusio",
+"when": "Centro · Piazza Cordusio",
+"address": "Via Cordusio 2, 20123 Milano",
+"hours": "Lun–jue 10:00–20:00 · vie–sáb 10:00–21:00 · dom 10:00–20:00 (oficial)",
+"url": "https://map.uniqlo.com/it/it/detail/12500801",
+"look": "Camiseta 100% algodón Supima.",
+"products": [
+[
+"Camiseta Supima (Francia, referencia)",
+"https://www.uniqlo.com/fr/fr/products/E455365-000/00"
+]
+],
+"why": "Recomendación personal de compras (telas suaves y ligeras). Tienda insignia; alternativa si no se compró en París. A pocos minutos de Cadorna."
+},
+{
+"id": "mango-milano",
+"city": "milan",
+"emoji": "🧥",
+"prio": "5",
+"name": "Mango · Galleria del Corso",
+"when": "Centro · San Babila",
+"address": "Galleria del Corso 2, 20122 Milano",
+"hours": "Todos los días 10:00–21:00 (oficial)",
+"url": "https://shop.mango.com/it/it/stores/milano/galleria-del-corso-2/11851",
+"look": "Camisas casuales de lyocell tejido (Mango Man).",
+"products": [],
+"why": "Recomendación personal de compras (telas suaves y ligeras). Tiene sección de hombre; alternativa a la tienda de París."
+},
+{
+"id": "boggi",
+"city": "milan",
+"emoji": "👔",
+"prio": "6",
+"name": "Casa Boggi",
+"when": "Centro · San Babila",
+"address": "Via Durini 28, 20122 Milano",
+"hours": "Lun–sáb 10:00–20:00 · dom 10:30–20:00 (oficial)",
+"url": "https://www.boggi.com/it_IT/storedetails?country=IT&id=1050&store=milano-via-durini%2C-28",
+"look": "Camisas de vestir de popelina de algodón fino.",
+"products": [],
+"why": "Recomendación personal de compras (telas suaves y ligeras). Alternativa italiana a HAST para camisas de oficina."
 }
 ];

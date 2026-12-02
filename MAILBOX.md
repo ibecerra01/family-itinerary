@@ -14,6 +14,21 @@ Shared message log between the owner and any AI (Claude, ChatGPT, others).
 
 ---
 
+### 2026-12-02 · Claude · branch claude/serene-allen-n8r43a
+**Did:** Disney Sat 5 Dec hours added: both parks 9:00–22:00 (Extra Magic Time 8–9 only for Disney-hotel guests). Source: Disney calendar as compiled by mickeyfromthe.uk (updated 2 Nov) + fan page; Disney's own calendar page could not be read for that date by the scraper. CDG night booked: Holiday Inn Express Paris-CDG Airport, 5 Rue du Voyageur, Roissy-en-France (breakfast included); guide updated, checklist item marked done. Booking reference, guest name, card and price are NOT stored.
+**Status:** done on branch; publishing now with the shopping tiles and Kuna Naan (owner said "publica").
+**Next / requests:** Owner: confirm hotel shuttle from CDG T2D / to T1.
+
+### 2026-12-01 · Claude · branch claude/serene-allen-n8r43a
+**Did:** Added Kuna Naan (39 Rue Jean-Baptiste Pigalle, raclette naans ~€11–12) to Paris "Comer y beber", owner request. Hours from directory listings (official page has none); Sunday evening unconfirmed, flagged in the tile.
+**Status:** done on branch, NOT yet merged (together with the shopping tiles).
+**Next / requests:** Owner: "publica".
+
+### 2026-11-26 · Claude · branch claude/serene-allen-n8r43a
+**Did:** Shopping: "🛍️ Compras" topic in París/Múnich/Milán tabs with store tiles (`GUIDE_SHOPS` in guide-details.js: priority badge, what to look for, official hours, product links, "Ver dónde", store link) and "🧺 Lista de compras" in Viaje (6 priorities, checkboxes saved per phone, "Ver tienda" jumps to the city). Verified 2026-11-26 on official store pages: IUMAN is at Galleria Pattari 2 (daily 10–20:30); HAST opens Sun 6 Dec 14:30–18:30; Uniqlo/Mango/Boggi hours official. CALIDA hours from a non-official listing (por confirmar). Intimissimi Italy: "Extrafine Superior Cotton" is sold as "100% Cotone Superior"; Italian Pima tee is 93/7 with elastane.
+**Status:** done on branch, NOT yet merged.
+**Next / requests:** Owner: "publica". No health/home info on the site (only "ropa ligera").
+
 ### 2026-11-11 · Claude · main (history rewritten, owner request)
 **Did:** Rewrote the full git history with git-filter-repo to remove the child's name/age, the Paris–Munich flight number and the home-country/connection city names from every old version; force-pushed `main` and the working branch (new head 68af097; old main was b672e10). Final files unchanged. Also published the privacy commit (noindex, robots.txt, no home flights).
 **Status:** LIVE.

@@ -104,6 +104,7 @@ const SHOWS = [
 
 const PREP = [
 ["Entradas compradas para el sáb 5 dic ✓ · 1 día / 2 parques: se puede pasar de un parque al otro", OFFICIAL_SITE],
+["Horario sáb 5 dic: ambos parques 9:00–22:00. Llegar a la entrada ~8:30 (abre a las 9:00)", "https://www.disneylandparis.com/en-usd/calendars/park-hours"],
 ["Si quieren comida con mesa, reservar ya (abre hasta 2 meses antes, web o app). Revisar también turnos de \"almuerzo\" hacia las 17:00", "https://www.disneylandparis.com/en-usd/dining/advance-table-booking"],
 ["Descargar la app Disneyland Paris y guardar en el teléfono los 2 PDF del mapa oficial (pestaña Mapas)", PDF_DLP],
 ["Medir la altura de la niña y descartar lo que no aplique", ""],
@@ -205,7 +206,7 @@ function drawRides(){
 }
 
 function drawShows(){
- let h='<div class="dz-note">Temporada de Navidad oficial: <b>7 nov 2026 – 6 ene 2027</b>. El horario del parque para el 5 dic aún no está publicado (revisar a fines de noviembre). <b>Los horarios de shows cambian cada día: confirmarlos en la app</b>. Llegar 30–60 min antes a desfiles y shows populares. Un desfile en un parque y un show nocturno en el otro pueden coincidir: elegir según los horarios del día.</div>';
+ let h='<div class="dz-note">Temporada de Navidad oficial: <b>7 nov 2026 – 6 ene 2027</b>. Horario del sáb 5 dic: <b>ambos parques 9:00–22:00</b> (Extra Magic Time 8:00–9:00 solo para huéspedes de hoteles Disney). Fuente: calendario de Disney recopilado por Mickey From The UK (2 nov); confirmar en la app el mismo día, puede cerrar antes por eventos privados. <b>Los horarios de shows cambian cada día: confirmarlos en la app</b>. Llegar 30–60 min antes a desfiles y shows populares. Un desfile en un parque y un show nocturno en el otro pueden coincidir: elegir según los horarios del día.</div>';
  SHOWS.forEach(s=>{h+='<div class="dz-row dz-show"><div class="dz-main"><b>'+esc(s[0])+'</b><small>'+esc(s[1])+'</small><div class="dz-txt">'+esc(s[2])+'</div></div></div>';});
  body.innerHTML=h;
 }
