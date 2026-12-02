@@ -14,6 +14,11 @@ Shared message log between the owner and any AI (Claude, ChatGPT, others).
 
 ---
 
+### 2026-12-02 · Claude · main (owner said "publica")
+**Did:** Viaje tab: new "Cómo reservar" section (11 bookings with steps, deadlines and official websites; details in GUIDE_DETAILS). Tax-free tips replaced with general instructions (residence outside the EU, PABLO customs kiosks at CDG on departure; source douane.gouv.fr); no home country mentioned. Removed 8 stale detail texts left from the market list. Also live: Louvre visit Mon 7 and EU-rate prices.
+**Status:** LIVE.
+**Next / requests:** Owner: tell which bookings are done so they can be marked in the checklist.
+
 ### 2026-12-02 · Claude · branch claude/serene-allen-n8r43a
 **Did:** Prices updated: the family holds EU passports, and both the Louvre (€22) and Sainte-Chapelle (€16) give the EEA rate to EEA citizens OR residents (official pages). Tax-free tips now say refunds depend on residence outside the EU, so EU-passport holders need proof of non-EU residence. Nationality itself is not written on the site (only "tarifa UE/EEE").
 **Status:** done on branch, NOT yet merged (with the Louvre visit).
