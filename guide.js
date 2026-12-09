@@ -113,6 +113,7 @@ milan: ["Milán", [
   ["De Milano Centrale a Cadorna: metro M2 (verde), directo, sin cambios","o","https://www.atm.it/"]]],
  ["Plan", [
   ["Itinerario pendiente: Duomo, Castello Sforzesco (junto a Cadorna), Brera y mercados navideños","s"],
+  ["San Siro: visita al estadio y museo, sin fecha ni reserva todavía","s","https://www.sansirostadium.com/"],
   ["Excursiones posibles: lago de Como, Bérgamo, Turín o los Alpes; elegir 1–2 días","s"]]],
  ["Compras", [
   ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
