@@ -500,7 +500,7 @@ window.GUIDE_SHOPS = [
 "emoji": "🩲",
 "prio": "2",
 "name": "CALIDA · Rindermarkt",
-"when": "Mié 9 · junto a Marienplatz y Viktualienmarkt",
+"when": "Jue 10 · junto a Marienplatz y Viktualienmarkt",
 "address": "Rindermarkt 1, 80331 München",
 "hours": "Lun–jue 10:00–18:30 · vie 10:00–20:00 · sáb 10:00–18:00 · dom cerrado (listado no oficial, por confirmar)",
 "url": "https://www.calida.com/de-de/storefinder",
@@ -519,7 +519,7 @@ window.GUIDE_SHOPS = [
 "https://www.calida.com/de-de/cms/herren-basic-kollektion/"
 ]
 ],
-"why": "Recomendación personal de compras (telas suaves y ligeras). Primera parada sugerida en Múnich: Balanced Day es de lo más cercano a la recomendación de MicroModal. Queda en el recorrido del miércoles 9, entre Marienplatz y Viktualienmarkt."
+"why": "Recomendación personal de compras (telas suaves y ligeras). Primera parada sugerida en Múnich: Balanced Day es de lo más cercano a la recomendación de MicroModal. Parada prevista el jueves 10 por la tarde, entre Marienplatz y Viktualienmarkt."
 },
 {
 "id": "iuman",
