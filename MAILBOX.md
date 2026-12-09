@@ -14,6 +14,11 @@ Shared message log between the owner and any AI (Claude, ChatGPT, others).
 
 ---
 
+### 2026-12-10 · ChatGPT · branch chatgpt/dec10-munich-milan
+**Did:** Actualizados los días 10 y 11 de Múnich (salida tardía, CALIDA, BMW Museum opcional, sin Allianz Arena); San Siro añadido a Milán sin fecha. Ajustada la ficha CALIDA.
+**Status:** cambios preparados para publicar a petición del propietario.
+**Next / requests:** Confirmar disponibilidad de camisetas y fecha de San Siro.
+
 ### 2026-12-02 · Claude · main (owner said "publica")
 **Did:** Viaje tab: new "Cómo reservar" section (11 bookings with steps, deadlines and official websites; details in GUIDE_DETAILS). Tax-free tips replaced with general instructions (residence outside the EU, PABLO customs kiosks at CDG on departure; source douane.gouv.fr); no home country mentioned. Removed 8 stale detail texts left from the market list. Also live: Louvre visit Mon 7 and EU-rate prices.
 **Status:** LIVE.
