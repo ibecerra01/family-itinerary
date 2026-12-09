@@ -113,7 +113,8 @@ milan: ["Milán", [
   ["De Milano Centrale a Cadorna: metro M2 (verde), directo, sin cambios","o","https://www.atm.it/"]]],
  ["Plan", [
   ["Itinerario pendiente: Duomo, Castello Sforzesco (junto a Cadorna), Brera y mercados navideños","s"],
-  ["Excursiones posibles: lago de Como, Bérgamo, Turín o los Alpes; elegir 1–2 días","s"]]],
+  ["Excursiones posibles: lago de Como, Bérgamo, Turín o los Alpes; elegir 1–2 días","s"],
+  ["Christmas Wonderland Milano · parque navideño familiar en MIND (opcional, sin fecha asignada). Ver entradas, espectáculos y transporte","s","https://tickets.christmaswonderland.world/it/shop/biglietti"]]],
  ["Compras", [
   ["Llevar una camiseta de referencia para comparar el tacto; probar antes de comprar varias unidades","s"],
   ["En diciembre puede haber poca ropa de verano (camisas muy ligeras); ropa interior y camisetas básicas suelen estar todo el año","s"],
